@@ -45,10 +45,6 @@ bash scripts/build-windows.sh
 # → build/dist/Katamerismos-Mathiton/Katamerismos-Mathiton-win_x64.exe
 ```
 Το `.exe` (περίπου 5,5 MB) χρησιμοποιεί Neutralinojs και το Microsoft Edge WebView2 των Windows 10/11. Δεν είναι ψηφιακά υπογεγραμμένο, οπότε τα Windows μπορεί να δείξουν προειδοποίηση SmartScreen την πρώτη φορά.
-> Το build έχει δοκιμαστεί σε Linux. Το αποτέλεσμα για Windows δεν έχει δοκιμαστεί σε πραγματικό σύστημα· αναφορές είναι ευπρόσδεκτες.
-Δείγματα δεδομένων
-Στο `samples/` υπάρχουν τρία αρχεία με 1000 φανταστικούς μαθητές (γενικό/Β΄, Α΄ Λυκείου, Γ΄ Λυκείου). Παράγονται με `python3 scripts/make_samples.py` (απαιτεί `openpyxl`).
-Δομή
 ```
 src/index.html            η εφαρμογή (HTML, CSS, JS)
 src/icon.*                εικονίδιο (SVG, PNG, ICO)
